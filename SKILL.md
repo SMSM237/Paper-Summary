@@ -1,5 +1,8 @@
 ---
 name: paper-summary
+license: MIT
+metadata:
+  author: SMSM
 description: Produce a rigorous Korean-led review of a scientific paper PDF, with verified bibliographic metadata and DOI, figure screenshots embedded directly in Markdown, panel-level interpretation, supplementary-material retrieval, methods extraction, translational relevance, and peer-review critique. Use when asked to summarize, explain, critically evaluate, or connect biomedical, life-science, clinical, organoid, MPS, drug-response, or multi-omics papers to ongoing research.
 ---
 
