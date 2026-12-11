@@ -212,7 +212,7 @@ Repeat for every reviewed main, extended, and supplementary figure.
 
 ##### Figure X - [short title]
 
-![Figure X](./figure-x.png)
+`![Figure X](./figure-x.png)`
 
 **One-sentence message:** Figure X [does what] and therefore [supports which part of the paper's argument].
 
